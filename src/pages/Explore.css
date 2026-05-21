@@ -1,0 +1,80 @@
+.explore-page {
+  padding: 4rem 5%;
+  min-height: 80vh;
+}
+
+.explore-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.explore-header h1 {
+  font-size: 2.5rem;
+  color: var(--dark-brown);
+  margin-bottom: 0.5rem;
+}
+
+.explore-header p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.explore-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 300px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-bar input:focus {
+  border-color: var(--orange);
+}
+
+.filter-panel select {
+  padding: 1rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: var(--white);
+  outline: none;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.filter-panel select:focus {
+  border-color: var(--orange);
+}
+
+.no-results {
+  text-align: center;
+  padding: 5rem 0;
+  grid-column: 1 / -1;
+  color: var(--text-secondary);
+}
+
+.no-results h3 {
+  color: var(--dark-brown);
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
